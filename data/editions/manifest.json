@@ -1,0 +1,35 @@
+{
+  "collection_id": "jami-at-tirmidhi",
+  "default_numbering": "abdul_baqi",
+  "editions": {
+    "ara-tirmidhi": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi.min.json",
+      "lang": "ar",
+      "hadith_count": 3998,
+      "section_count": 50
+    },
+    "ara-tirmidhi1": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi1.min.json",
+      "lang": "ar",
+      "hadith_count": 3998,
+      "section_count": 50
+    },
+    "eng-tirmidhi": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-tirmidhi.min.json",
+      "lang": "en",
+      "hadith_count": 3998,
+      "section_count": 50
+    },
+    "ind-tirmidhi": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi.min.json",
+      "lang": "ms",
+      "hadith_count": 3998,
+      "section_count": 50
+    },
+    "uthumany-tirmidhi": {
+      "url": "https://uthumany.github.io/all-hadith-books/api/tirmidhi.json",
+      "lang": "multi",
+      "hadith_count": 421
+    }
+  }
+}

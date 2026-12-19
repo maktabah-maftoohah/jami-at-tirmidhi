@@ -3,47 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maktabah Maftoohah — Jami' at-Tirmidhi</title>
-  <meta name="description" content="Maktabah Maftoohah — Jami' at-Tirmidhi (جامع الترمذي) — Zero-Build Digital Islamic Heritage Library.">
+  <meta name="theme-color" content="#064e3b">
+  <meta name="description" content="Koleksi Hadis Jami' at-Tirmidhi dengan teks Arab, terjemahan Inggeris & Melayu, sokongan UI Melayu/Inggeris/Arab, dan carian luar talian.">
   <link rel="canonical" href="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/">
-
-  <!-- Multilingual Alternates -->
   <link rel="alternate" hreflang="ms" href="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/?lang=ms">
   <link rel="alternate" hreflang="en" href="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/?lang=en">
   <link rel="alternate" hreflang="ar" href="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/?lang=ar">
   <link rel="alternate" hreflang="x-default" href="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/">
-
-  <!-- Open Graph & Social Cards -->
+  <title>Maktabah Maftoohah — Jami' at-Tirmidhi</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/main.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Maktabah Maftoohah — Jami' at-Tirmidhi">
   <meta property="og:title" content="Maktabah Maftoohah — Jami' at-Tirmidhi">
-  <meta property="og:description" content="Maktabah Maftoohah — Jami' at-Tirmidhi (جامع الترمذي) — Zero-Build Digital Islamic Heritage Library.">
+  <meta property="og:description" content="Koleksi Hadis Jami' at-Tirmidhi — Melayu, Inggeris & Arab.">
   <meta property="og:url" content="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/">
-
-  <!-- Structured Data JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Book",
-    "name": "Maktabah Maftoohah — Jami' at-Tirmidhi",
-    "url": "https://maktabah-maftoohah.github.io/jami-at-tirmidhi/",
-    "inLanguage": ["ar", "ms", "en"],
-    "publisher": {
-      "@type": "Organization",
-      "name": "Maktabah Maftoohah",
-      "url": "https://maktabah-maftoohah.github.io/"
-    }
-  }
-  </script>
-
-  <!-- Google Fonts: Amiri, Scheherazade New, and Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="./css/main.css">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <meta name="theme-color" content="#064e3b">
+  <meta property="og:image" content="https://maktabah-maftoohah.github.io/jami-at-tirmidhi/assets/og-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <header class="app-header">
@@ -53,15 +30,24 @@
         <p class="app-title-ar" dir="rtl">جامع الترمذي</p>
       </div>
       <div class="header-actions">
+        <select id="bookSelector" class="select-control" aria-label="Kitab"></select>
+        <select id="numberingSelector" class="select-control" aria-label="Penomoran">
+          <option value="abdul_baqi" selected>'Abd al-Baqi (Default)</option>
+          <option value="universal">Universal</option>
+          <option value="in_book">In-Book</option>
+        </select>
         <button id="themeToggle" class="btn-icon" title="Tukar Tema">🌙</button>
-        <button id="langToggle" class="btn-pill" title="Tukar Bahasa">MY / EN</button>
+        <button id="langToggle" class="btn-pill" title="Tukar Bahasa">MS / EN / AR</button>
       </div>
     </div>
   </header>
 
   <main class="app-main">
     <section class="hero-section">
-      <p class="hero-desc">Maktabah Maftoohah — Perpustakaan Digital Terbuka</p>
+      <p id="heroDesc" class="hero-desc">Maktabah Maftoohah — Perpustakaan Digital Terbuka (Jami' at-Tirmidhi)</p>
+      <div class="search-bar">
+        <input id="hadithSearch" type="search" class="search-input" placeholder="Cari nombor atau teks hadis...">
+      </div>
     </section>
     <section id="contentView" class="content-container">
       <p class="loading-state">Memuatkan kandungan...</p>
@@ -69,7 +55,7 @@
   </main>
 
   <footer class="app-footer">
-    <p>Maktabah Maftoohah — Zero-Build Open Islamic Heritage</p>
+    <p>Maktabah Maftoohah — Zero-Build Open Islamic Heritage Library</p>
   </footer>
 
   <script type="module" src="./js/app.js"></script>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <rect width="1280" height="640" fill="#064e3b"/>
+  <rect x="24" y="24" width="1232" height="592" rx="20" fill="none" stroke="#d97706" stroke-width="4"/>
+  <text x="640" y="270" text-anchor="middle" fill="#fbbf24" font-family="serif" font-size="84">جامع الترمذي</text>
+  <text x="640" y="370" text-anchor="middle" fill="#ecfdf5" font-family="system-ui,sans-serif" font-size="48" font-weight="700">Maktabah Maftoohah — Jami' at-Tirmidhi</text>
+  <text x="640" y="440" text-anchor="middle" fill="#a7f3d0" font-family="system-ui,sans-serif" font-size="28">Zero-Build Digital Islamic Heritage Library</text>
+</svg>

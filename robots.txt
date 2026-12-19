@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://maktabah-maftoohah.github.io/jami-at-tirmidhi/sitemap.xml

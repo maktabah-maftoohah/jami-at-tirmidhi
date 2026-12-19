@@ -1,0 +1,25 @@
+{
+  "book_number": 5,
+  "title": {
+    "ar": "كتاب 5",
+    "ms": "Kitab Dua Solat",
+    "en": "The Book on the Two Eids"
+  },
+  "hadith_count": 14,
+  "hadiths": [
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543
+  ]
+}

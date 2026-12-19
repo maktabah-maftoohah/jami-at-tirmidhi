@@ -1,0 +1,20 @@
+{
+  "book_number": 35,
+  "title": {
+    "ar": "كتاب 35",
+    "ms": "Kitab Sifat Neraka",
+    "en": "Chapters On Witnesses"
+  },
+  "hadith_count": 9,
+  "hadiths": [
+    2295,
+    2296,
+    2297,
+    2299,
+    2300,
+    2301,
+    2302,
+    "2302.2",
+    2303
+  ]
+}

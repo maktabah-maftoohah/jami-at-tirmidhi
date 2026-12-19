@@ -1,0 +1,452 @@
+[
+  {
+    "book_number": 0,
+    "title": {
+      "ar": "كتاب 0",
+      "ms": "Pendahuluan",
+      "en": "Pendahuluan"
+    },
+    "hadith_count": 0
+  },
+  {
+    "book_number": 1,
+    "title": {
+      "ar": "كتاب 1",
+      "ms": "Kitab Bersuci (Taharah)",
+      "en": "The Book on Purification"
+    },
+    "hadith_count": 148
+  },
+  {
+    "book_number": 2,
+    "title": {
+      "ar": "كتاب 2",
+      "ms": "Kitab Solat",
+      "en": "The Book on Salat (Prayer)"
+    },
+    "hadith_count": 304
+  },
+  {
+    "book_number": 3,
+    "title": {
+      "ar": "كتاب 3",
+      "ms": "Kitab Witir",
+      "en": "The Book on Al-Witr"
+    },
+    "hadith_count": 36
+  },
+  {
+    "book_number": 4,
+    "title": {
+      "ar": "كتاب 4",
+      "ms": "Kitab Hari Jumaat",
+      "en": "The Book on the Day of Friday"
+    },
+    "hadith_count": 42
+  },
+  {
+    "book_number": 5,
+    "title": {
+      "ar": "كتاب 5",
+      "ms": "Kitab Dua Solat",
+      "en": "The Book on the Two Eids"
+    },
+    "hadith_count": 14
+  },
+  {
+    "book_number": 6,
+    "title": {
+      "ar": "كتاب 6",
+      "ms": "Kitab Jenazah",
+      "en": "The Book on Traveling"
+    },
+    "hadith_count": 73
+  },
+  {
+    "book_number": 7,
+    "title": {
+      "ar": "كتاب 7",
+      "ms": "Kitab Zakat",
+      "en": "The Book on Zakat"
+    },
+    "hadith_count": 65
+  },
+  {
+    "book_number": 8,
+    "title": {
+      "ar": "كتاب 8",
+      "ms": "Kitab Puasa",
+      "en": "The Book on Fasting"
+    },
+    "hadith_count": 127
+  },
+  {
+    "book_number": 9,
+    "title": {
+      "ar": "كتاب 9",
+      "ms": "Kitab Haji",
+      "en": "The Book on Hajj"
+    },
+    "hadith_count": 157
+  },
+  {
+    "book_number": 10,
+    "title": {
+      "ar": "كتاب 10",
+      "ms": "Kitab Jual Beli",
+      "en": "The Book on Jana''iz (Funerals)"
+    },
+    "hadith_count": 115
+  },
+  {
+    "book_number": 11,
+    "title": {
+      "ar": "كتاب 11",
+      "ms": "Kitab Hukum-Hakaman",
+      "en": "The Book on Marriage"
+    },
+    "hadith_count": 67
+  },
+  {
+    "book_number": 12,
+    "title": {
+      "ar": "كتاب 12",
+      "ms": "Kitab Ganti Rugi (Diyat)",
+      "en": "The Book on Suckling"
+    },
+    "hadith_count": 29
+  },
+  {
+    "book_number": 13,
+    "title": {
+      "ar": "كتاب 13",
+      "ms": "Kitab Hudud",
+      "en": "The Book on Divorce and Li'an"
+    },
+    "hadith_count": 31
+  },
+  {
+    "book_number": 14,
+    "title": {
+      "ar": "كتاب 14",
+      "ms": "Kitab Perburuan & Sembelihan",
+      "en": "The Book on Business"
+    },
+    "hadith_count": 117
+  },
+  {
+    "book_number": 15,
+    "title": {
+      "ar": "كتاب 15",
+      "ms": "Kitab Korban",
+      "en": "The Chapters On Judgements From The Messenger of Allah"
+    },
+    "hadith_count": 64
+  },
+  {
+    "book_number": 16,
+    "title": {
+      "ar": "كتاب 16",
+      "ms": "Kitab Nazar & Sumpah",
+      "en": "The Book on Blood Money"
+    },
+    "hadith_count": 37
+  },
+  {
+    "book_number": 17,
+    "title": {
+      "ar": "كتاب 17",
+      "ms": "Kitab Peperangan (Siyar)",
+      "en": "The Book on Legal Punishments (Al-Hudud)"
+    },
+    "hadith_count": 45
+  },
+  {
+    "book_number": 18,
+    "title": {
+      "ar": "كتاب 18",
+      "ms": "Kitab Kelebihan Jihad",
+      "en": "The Book on Hunting"
+    },
+    "hadith_count": 29
+  },
+  {
+    "book_number": 19,
+    "title": {
+      "ar": "كتاب 19",
+      "ms": "Kitab pakaian",
+      "en": "The Book on Sacrifices"
+    },
+    "hadith_count": 31
+  },
+  {
+    "book_number": 20,
+    "title": {
+      "ar": "كتاب 20",
+      "ms": "Kitab Makanan",
+      "en": "The Book on Vows and Oaths"
+    },
+    "hadith_count": 24
+  },
+  {
+    "book_number": 21,
+    "title": {
+      "ar": "كتاب 21",
+      "ms": "Kitab Minuman",
+      "en": "The Book on Military Expeditions"
+    },
+    "hadith_count": 72
+  },
+  {
+    "book_number": 22,
+    "title": {
+      "ar": "كتاب 22",
+      "ms": "Kitab Kebaikan & Silaturahim",
+      "en": "The Book on Virtues of Jihad"
+    },
+    "hadith_count": 51
+  },
+  {
+    "book_number": 23,
+    "title": {
+      "ar": "كتاب 23",
+      "ms": "Kitab Perubatan",
+      "en": "The Book on Jihad"
+    },
+    "hadith_count": 50
+  },
+  {
+    "book_number": 24,
+    "title": {
+      "ar": "كتاب 24",
+      "ms": "Kitab Pakaian & Perhiasan",
+      "en": "The Book on Clothing"
+    },
+    "hadith_count": 68
+  },
+  {
+    "book_number": 25,
+    "title": {
+      "ar": "كتاب 25",
+      "ms": "Kitab Adab",
+      "en": "The Book on Food"
+    },
+    "hadith_count": 73
+  },
+  {
+    "book_number": 26,
+    "title": {
+      "ar": "كتاب 26",
+      "ms": "Kitab Zikir & Doa",
+      "en": "The Book on Drinks"
+    },
+    "hadith_count": 37
+  },
+  {
+    "book_number": 27,
+    "title": {
+      "ar": "كتاب 27",
+      "ms": "Kitab Fadhilat al-Quran",
+      "en": "Chapters on Righteousness And Maintaining Good Relations With Relatives"
+    },
+    "hadith_count": 141
+  },
+  {
+    "book_number": 28,
+    "title": {
+      "ar": "كتاب 28",
+      "ms": "Kitab Manasik Tambahan",
+      "en": "Chapters on Medicine"
+    },
+    "hadith_count": 54
+  },
+  {
+    "book_number": 29,
+    "title": {
+      "ar": "كتاب 29",
+      "ms": "Kitab Qadar",
+      "en": "Chapters On Inheritance"
+    },
+    "hadith_count": 26
+  },
+  {
+    "book_number": 30,
+    "title": {
+      "ar": "كتاب 30",
+      "ms": "Kitab Fitnah",
+      "en": "Chapters On Wasaya (Wills and Testament)"
+    },
+    "hadith_count": 9
+  },
+  {
+    "book_number": 31,
+    "title": {
+      "ar": "كتاب 31",
+      "ms": "Kitab Mimpi",
+      "en": "Chapters On Wala' And Gifts"
+    },
+    "hadith_count": 8
+  },
+  {
+    "book_number": 32,
+    "title": {
+      "ar": "كتاب 32",
+      "ms": "Kitab Kesaksian",
+      "en": "Chapters On Al-Qadar"
+    },
+    "hadith_count": 26
+  },
+  {
+    "book_number": 33,
+    "title": {
+      "ar": "كتاب 33",
+      "ms": "Kitab Zuhud",
+      "en": "Chapters On Al-Fitan"
+    },
+    "hadith_count": 112
+  },
+  {
+    "book_number": 34,
+    "title": {
+      "ar": "كتاب 34",
+      "ms": "Kitab Hari Kiamat & Sifat Syurga",
+      "en": "Chapters On Dreams"
+    },
+    "hadith_count": 25
+  },
+  {
+    "book_number": 35,
+    "title": {
+      "ar": "كتاب 35",
+      "ms": "Kitab Sifat Neraka",
+      "en": "Chapters On Witnesses"
+    },
+    "hadith_count": 9
+  },
+  {
+    "book_number": 36,
+    "title": {
+      "ar": "كتاب 36",
+      "ms": "Kitab Iman",
+      "en": "Chapters On Zuhd"
+    },
+    "hadith_count": 111
+  },
+  {
+    "book_number": 37,
+    "title": {
+      "ar": "كتاب 37",
+      "ms": "Kitab Ilmu",
+      "en": "Chapters on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara'"
+    },
+    "hadith_count": 108
+  },
+  {
+    "book_number": 38,
+    "title": {
+      "ar": "كتاب 38",
+      "ms": "Kitab Minta Izin",
+      "en": "Chapters on the description of Paradise"
+    },
+    "hadith_count": 51
+  },
+  {
+    "book_number": 39,
+    "title": {
+      "ar": "كتاب 39",
+      "ms": "Kitab Akhlak",
+      "en": "The Book on the Description of Hellfire"
+    },
+    "hadith_count": 34
+  },
+  {
+    "book_number": 40,
+    "title": {
+      "ar": "كتاب 40",
+      "ms": "Kitab Sifat Qiamat",
+      "en": "The Book on Faith"
+    },
+    "hadith_count": 39
+  },
+  {
+    "book_number": 41,
+    "title": {
+      "ar": "كتاب 41",
+      "ms": "Kitab Syamail Muhammadiyyah",
+      "en": "Chapters on Knowledge"
+    },
+    "hadith_count": 43
+  },
+  {
+    "book_number": 42,
+    "title": {
+      "ar": "كتاب 42",
+      "ms": "Kitab Pujian & Doa",
+      "en": "Chapters on Seeking Permission"
+    },
+    "hadith_count": 47
+  },
+  {
+    "book_number": 43,
+    "title": {
+      "ar": "كتاب 43",
+      "ms": "Kitab Kelebihan Sahabat",
+      "en": "Chapters on Manners"
+    },
+    "hadith_count": 138
+  },
+  {
+    "book_number": 44,
+    "title": {
+      "ar": "كتاب 44",
+      "ms": "Kitab Kelebihan Ahli Bait",
+      "en": "Chapters on Parables"
+    },
+    "hadith_count": 17
+  },
+  {
+    "book_number": 45,
+    "title": {
+      "ar": "كتاب 45",
+      "ms": "Kitab Biografi",
+      "en": "Chapters on The Virtues of the Qur'an"
+    },
+    "hadith_count": 52
+  },
+  {
+    "book_number": 46,
+    "title": {
+      "ar": "كتاب 46",
+      "ms": "Kitab Tafsir al-Quran",
+      "en": "Chapters on Recitation"
+    },
+    "hadith_count": 23
+  },
+  {
+    "book_number": 47,
+    "title": {
+      "ar": "كتاب 47",
+      "ms": "Kitab Al-Ilal (Catatan Hadis)",
+      "en": "Chapters on Tafsir"
+    },
+    "hadith_count": 424
+  },
+  {
+    "book_number": 48,
+    "title": {
+      "ar": "كتاب 48",
+      "ms": "Chapters on Supplication",
+      "en": "Chapters on Supplication"
+    },
+    "hadith_count": 244
+  },
+  {
+    "book_number": 49,
+    "title": {
+      "ar": "كتاب 49",
+      "ms": "Chapters on Virtues",
+      "en": "Chapters on Virtues"
+    },
+    "hadith_count": 351
+  }
+]
